@@ -8,3 +8,6 @@
 **Trabajo no planificado realizado:**
 * Refinamiento y slicing de historias de usuario existentes
 * Investigación de offering de Azure para ONGs
+
+Horas trabajadas: 6 horas
+Horas totales: 30 horas

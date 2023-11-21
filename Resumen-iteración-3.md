@@ -1,7 +1,7 @@
 ### User stories planificadas terminadas
 
 - [3.1: Visualización de información de donante](https://github.com/joaquincasal/fhba-mkt/issues/5)
-- [4: Validaciones de donante](https://github.com/joaquincasal/fhba-mkt/issues/29)
+- [4: Login](https://github.com/joaquincasal/fhba-mkt/issues/8)
 
 ### User stories planificadas no terminadas
 

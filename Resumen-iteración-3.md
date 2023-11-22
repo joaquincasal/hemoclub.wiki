@@ -5,7 +5,7 @@
 
 ### User stories planificadas no terminadas
 
-- [3.3: Boilerplate de estilos](https://github.com/joaquincasal/fhba-mkt/issues/33)
+- [3.3: Layout de estilos](https://github.com/joaquincasal/fhba-mkt/issues/33)
 - [3.4: Traducción de mensajes de inglés a español](https://github.com/joaquincasal/fhba-mkt/issues/34)
 
 ### Trabajo no planificado realizado

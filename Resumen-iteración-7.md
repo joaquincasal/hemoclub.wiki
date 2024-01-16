@@ -21,5 +21,5 @@
 
 ### Horas (wip)
 
-- Horas trabajadas: x horas
-- Horas totales: 64+x horas
+- Horas trabajadas: 6 horas
+- Horas totales: 70 horas

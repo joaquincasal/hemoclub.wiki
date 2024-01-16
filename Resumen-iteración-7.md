@@ -19,7 +19,7 @@
 
 - Cobertura: 95%
 
-### Horas (wip)
+### Horas
 
 - Horas trabajadas: 6 horas
 - Horas totales: 70 horas

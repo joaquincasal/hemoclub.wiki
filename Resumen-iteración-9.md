@@ -1,5 +1,8 @@
 ### User stories planificadas terminadas
 
+5.2: [Manejo de errores en importación](https://github.com/joaquincasal/fhba-mkt/issues/28)
+5.3: [Manejo de datos vacíos en importación](https://github.com/joaquincasal/fhba-mkt/issues/53)
+7.1: [Completar pantalla de informes](https://github.com/joaquincasal/fhba-mkt/issues/49)
 
 ### User stories planificadas no terminadas
 
@@ -10,12 +13,12 @@
 
 ### Tests
 
-- Tests agregados: 0+x
-- Tests totales: 73+x
+- Tests agregados: 1
+- Tests totales: 74
 
-- Cobertura: 95%
+- Cobertura: 85%
 
 ### Horas
 
-- Horas trabajadas: x horas
-- Horas totales: 72+x horas
+- Horas trabajadas: 7 horas
+- Horas totales: 79 horas

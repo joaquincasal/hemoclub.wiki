@@ -1,8 +1,8 @@
 ### User stories planificadas terminadas
 
-5.2: [Manejo de errores en importación](https://github.com/joaquincasal/fhba-mkt/issues/28)
-5.3: [Manejo de datos vacíos en importación](https://github.com/joaquincasal/fhba-mkt/issues/53)
-7.1: [Completar pantalla de informes](https://github.com/joaquincasal/fhba-mkt/issues/49)
+- 5.2: [Manejo de errores en importación](https://github.com/joaquincasal/fhba-mkt/issues/28)
+- 5.3: [Manejo de datos vacíos en importación](https://github.com/joaquincasal/fhba-mkt/issues/53)
+- 7.1: [Completar pantalla de informes](https://github.com/joaquincasal/fhba-mkt/issues/49)
 
 ### User stories planificadas no terminadas
 

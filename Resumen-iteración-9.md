@@ -21,5 +21,5 @@
 
 ### Horas
 
-- Horas trabajadas: 7 horas
-- Horas totales: 79 horas
+- Horas trabajadas: 8 horas
+- Horas totales: 80 horas

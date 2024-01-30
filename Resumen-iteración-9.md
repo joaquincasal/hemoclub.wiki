@@ -6,6 +6,7 @@
 
 ### User stories planificadas no terminadas
 
+- [Configurar despliegue ambiente productivo](https://github.com/joaquincasal/fhba-mkt/issues/39)
 
 ### Trabajo no planificado realizado
 

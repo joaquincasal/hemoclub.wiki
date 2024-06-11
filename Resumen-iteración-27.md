@@ -10,7 +10,7 @@ Ninguna.
 
 ### Trabajo no planificado realizado
 
-Ninguno.
+Sacar Ransack del proyecto.
 
 ### Tests
 
